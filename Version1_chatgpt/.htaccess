@@ -1,0 +1,3 @@
+Options -Indexes
+DirectoryIndex index.html
+<FilesMatch "^(config\.php|schema\.sql)$">Require all denied</FilesMatch>
