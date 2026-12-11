@@ -2,3 +2,4 @@
 -- MySQL 8 / MariaDB, InnoDB, utf8mb4. Đã gộp mọi cột, chỉ mục, khóa ngoại
 -- từ các migration cũ nên KHÔNG cần chạy file migration_*.sql hay ALTER nào nữa.
 -- Có thể chạy lại an toàn: dùng CREATE TABLE IF NOT EXISTS (không xóa dữ liệu cũ).
+- Mỗi plugin ở cửa hàng plugin chỉ cài được cho 1 trợ lý ảo trong đội 
