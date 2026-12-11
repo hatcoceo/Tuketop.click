@@ -1,1 +1,4 @@
-
+-- database.sql — Cấu trúc CSDL đầy đủ (chạy MỘT LẦN trên CSDL trống)
+-- MySQL 8 / MariaDB, InnoDB, utf8mb4. Đã gộp mọi cột, chỉ mục, khóa ngoại
+-- từ các migration cũ nên KHÔNG cần chạy file migration_*.sql hay ALTER nào nữa.
+-- Có thể chạy lại an toàn: dùng CREATE TABLE IF NOT EXISTS (không xóa dữ liệu cũ).
